@@ -6,6 +6,8 @@ import {
 import ClientesPage from "./ClientesPage";
 import CampanasPage from "./CampanasPage";
 import ReportesPage from "./ReportesPage";
+import AutomatizacionPage from "./AutomatizacionPage";
+import IAChatPage from "./IAChatPage";
 
 // ── Datos de demo ─────────────────────────────────────────────
 const campaignData = [
@@ -211,9 +213,8 @@ export default function App() {
       case "Dashboard":      return <Dashboard />;
       case "Clientes":       return <ClientesPage />;
       case "Campañas": return <CampanasPage />;
-      case "Automatización": return <div style={{ padding: 40, color: "#94A3B8" }}>Automatización — próximamente</div>;
-      case "Reportes": return <ReportesPage />;
-      case "IA Chat":        return <div style={{ padding: 40, color: "#94A3B8" }}>IA Chat — próximamente</div>;
+      case "Automatización": return <AutomatizacionPage />;      case "Reportes": return <ReportesPage />;
+      case "IA Chat": return <IAChatPage />;
       default:               return <Dashboard />;
     }
   };
